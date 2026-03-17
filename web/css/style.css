@@ -7,6 +7,13 @@
 a{
      text-decoration: none !important;
 }
+ul{
+    margin-bottom: 0 !important;
+    padding-left: 0 !important;
+}
+li{
+    list-style: none;
+}
 .mainsection-heading h1{
 font-family: serif;
 text-align: center;
@@ -68,7 +75,7 @@ margin-bottom: 2rem;
     box-shadow: none !important;
 }
 .input-group-text{
-    background-color: #f9bf2a !important;
+    background-color: #fabe29 !important;
 }
 header{
     background-color: rgb(255, 250, 245);
@@ -126,7 +133,7 @@ font-size: 1.5rem;
 padding: 2rem 1rem;
 transition: 0.3s ease-in;
 overflow-y: scroll;
-
+z-index: 99;
 }
 .header-bottom-menu.open{
      left: 0;
@@ -189,6 +196,9 @@ padding: 0.5rem;
   }
   
 }
+/* hero banner */
+
+
 
 /* watch and buy */
 .watchandbuy-div{
@@ -299,6 +309,8 @@ transition: 0.3s;
 /* product section */
 .prd-crd{
     border-radius: 10px;
+    cursor: pointer;
+    position: relative;
 }
 .prd-img{
 border-radius: 10px 10px 0 0;
@@ -310,10 +322,39 @@ width: 100%;
 border-radius: 10px 10px 0 0;
 transition: 0.3s;
 }
-
+.crd-wishlist{
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+background-color: #fff;
+color: #fabe29;
+height: 25px;
+width: 25px;
+border-radius: 5px;
+opacity: 0.95;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.mobile-dis{
+     position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+background-color: #000;
+color: #fff;
+border-radius: 50%;
+font-size: 12px;
+padding: 4px;
+height: 35px;
+width: 35px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
 .prd-info{
     text-align: center;
     padding:0.5rem;
+    
 }
 .prd-info .prd-name{
     font-size: 18px;
@@ -335,4 +376,183 @@ transition: 0.3s;
     padding: 3px 5px;
     border-radius: 5px;
     margin-left: 1rem;
+    font-size: 14px;
+}
+@media (max-width:576px) {
+.prd-info .prd-name{
+    font-size: 14px;
+    -webkit-line-clamp: 1;
+    margin-bottom: 0;
+}
+.prd-info .prd-price del{
+    font-size: 10px;
+}
+.prd-info .prd-price .price{
+     font-size: 12px;
+}
+}
+
+
+/* review section */
+.review-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.review-slider .slick-slide {
+    padding: 4px;   /* space between cards */
+}
+
+.review-slider {
+    margin: 0 -4px; /* balance outer spacing */
+}
+.review-img {
+    height: 260px;
+    overflow: hidden;
+}
+
+.review-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.review-content {
+    padding: 12px;
+}
+
+.review-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-badge {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.review-user h6 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.stars {
+    color: #0d6efd;
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.review-text {
+    font-size: 13px;
+    color: #555;
+     display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 0;
+}
+
+/* footer top */
+.footer-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+}
+.footer-icons img{
+width: 60px;
+margin-bottom: 1rem;
+}
+.footer-icons a{
+    color: #fabe29;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+/* footer  */
+.accordion {
+       --bs-accordion-bg: transparent !important;
+        --bs-accordion-border-color: rgb(99, 99, 99) !important;
+        border-bottom: 1px solid rgb(99, 99, 99);
+        margin-bottom: 1rem;
+}
+.accordion-button{
+    justify-content: center;
+    font-weight: 600;
+}
+.accordion-button::after{
+    position: absolute;
+    right: 20px;
+}
+.accordion-button:focus{
+    box-shadow: none !important;
+}
+.accordion-button:not(.collapsed) {
+    color: #000 !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+.footer-text ul li a{
+    color: #000;
+}
+.footer-text .accordion-body ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.footerimg{
+    height: 120vh;
+    object-fit: cover;
+    object-position: bottom;
+    width: 100%;
+  /* height: auto; */
+}
+.footer-text{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+.Copyright{
+    font-weight: bold;
+    text-align: center;
+}
+@media (min-width:1440px) {
+.footerimg{
+    height: 150vh;
+    
+}
+}
+@media (max-width:576px) {
+.footerimg{
+    height: 70vh;
+    
+}
+.Copyright{
+    font-size: 12px;
+}
+.footer-icons img{
+margin-bottom:0;
+}
+}
+.whatsapp-icon{
+    position: fixed;
+    right: 30px;
+    bottom: 50px;
+
+}
+.whatsapp-icon img{
+    width: 50px;
+ filter: drop-shadow(0px 4px 6px rgba(0,0,0,0.4));
 }
